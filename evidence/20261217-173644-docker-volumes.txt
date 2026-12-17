@@ -1,0 +1,5 @@
+﻿# 12/17/2026 17:36:44  >  docker volume ls --filter "name=fa23-bai-003"
+DRIVER    VOLUME NAME
+local     fa23-bai-003-agent-workspace
+local     fa23-bai-003-jenkins-home
+

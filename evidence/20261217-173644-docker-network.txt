@@ -1,0 +1,4 @@
+﻿# 12/17/2026 17:36:44  >  docker network ls --filter "name=fa23-bai-003"
+NETWORK ID     NAME                           DRIVER    SCOPE
+c243a4e8893e   fa23-bai-003-jenkins-network   bridge    local
+

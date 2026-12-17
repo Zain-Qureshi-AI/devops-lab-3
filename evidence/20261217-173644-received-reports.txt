@@ -1,0 +1,15 @@
+﻿# 12/17/2026 17:36:46  >  Get-ChildItem received_reports | Select Name,LastWriteTime
+
+Name                               LastWriteTime        
+----                               -------------        
+latest_report.json                 12/17/2026 5:35:24 PM
+report_build1_20261217-145946.json 12/17/2026 2:59:46 PM
+report_build2_20261217-151851.json 12/17/2026 3:18:51 PM
+report_build3_20261217-171824.json 12/17/2026 5:18:24 PM
+report_build4_20261217-172219.json 12/17/2026 5:22:19 PM
+report_build5_20261217-172725.json 12/17/2026 5:27:25 PM
+report_build6_20261217-173325.json 12/17/2026 5:33:25 PM
+report_build7_20261217-173524.json 12/17/2026 5:35:24 PM
+
+
+
