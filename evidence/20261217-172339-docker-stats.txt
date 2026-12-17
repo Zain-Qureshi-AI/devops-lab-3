@@ -1,0 +1,5 @@
+﻿# 12/17/2026 17:23:39  >  docker stats --no-stream
+CONTAINER ID   NAME                              CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O        PIDS
+df4aa3389cf5   fa23-bai-003-jenkins-agent        1.00%     122.8MiB / 1GiB     11.99%    3.31MB / 3.18MB   20.5kB / 233kB   50
+f333103b28c2   fa23-bai-003-jenkins-controller   0.72%     669.5MiB / 2GiB     32.69%    6.93MB / 9.52MB   207MB / 16MB     65
+

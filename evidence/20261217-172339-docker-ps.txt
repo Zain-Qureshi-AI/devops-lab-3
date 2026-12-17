@@ -1,0 +1,5 @@
+﻿# 12/17/2026 17:23:39  >  docker ps -a --filter "name=fa23-bai-003"
+CONTAINER ID   IMAGE                         COMMAND                  CREATED       STATUS              PORTS                                         NAMES
+df4aa3389cf5   fa23-bai-003-agent-img        "/usr/local/bin/jenkΓÇª"   2 hours ago   Up About a minute                                                 fa23-bai-003-jenkins-agent
+f333103b28c2   fa23-bai-003-controller-img   "/usr/bin/tini -- /uΓÇª"   2 hours ago   Up 13 minutes       0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   fa23-bai-003-jenkins-controller
+
